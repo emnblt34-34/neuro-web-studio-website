@@ -1,0 +1,73 @@
+# .gitignore for Next.js + TypeScript + pnpm projects
+# Keep sensitive files, build artifacts and editor metadata out of the repo
+
+# Node modules
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Vercel / deployment
+.vercel/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Env files (do NOT commit secrets)
+.env
+.env.*
+!.env.example
+
+# Local env overrides
+.env.local
+.env.*.local
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage, cache, and build artifacts
+coverage/
+.cache/
+dist/
+
+# Storybook / bundler caches
+.storybook/
+.cache/
+.parcel-cache/
+
+# Jest and test outputs
+jest.config.js
+coverage/
+
+# Optional: keep lockfile (do not ignore pnpm-lock.yaml)
+# pnpm-lock.yaml
+
+# Misc
+.env.production
+.env.test
+
+# Ignore secrets by filename patterns (add any project-specific secret files here)
+secret.key
+
+# Keep example env files tracked
+!env.example
