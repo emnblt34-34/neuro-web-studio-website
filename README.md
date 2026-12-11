@@ -1,6 +1,6 @@
-# Neuro Web Studio
+# NeuroWeb Studio
 
-Bir web stüdyosu için tanıtım sitesi. Sayfalar: ana sayfa, hizmetler, portfolyo, fiyatlar, iletişim ve yönetim paneli.
+Eski girişimim NeuroWeb Studio'nun web sitesi (girişim artık aktif değil; site portfolyo olarak duruyor). Sayfalar: ana sayfa, hizmetler, portfolyo, fiyatlar, iletişim ve yönetim paneli.
 
 **Canlı:** https://v0-neuro-web-studio-website.vercel.app
 
@@ -18,4 +18,4 @@ Ardından http://localhost:3000 adresini aç.
 
 ---
 
-Marketing site for a web studio: home, services, portfolio, pricing, contact and an admin panel. Built with Next.js 16, React 19 and Tailwind CSS; first version generated with v0, deployed on Vercel.
+Website of NeuroWeb Studio, my former venture (no longer active; kept as a portfolio piece): home, services, portfolio, pricing, contact and an admin panel. Built with Next.js 16, React 19 and Tailwind CSS; first version generated with v0, deployed on Vercel.
